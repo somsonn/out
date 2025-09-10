@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Allow: /services/
+Allow: /events/
+Allow: /newss/
+Allow: /departments/
+Allow: /admission/
+Allow: /contact-us
+Allow: /vision
+Allow: /mph
+Allow: /colleague-gallery
+Allow: /community-engagement
+Allow: /profiles-of-distinguished-alumni
+Allow: /read-vacancy
+Allow: /research
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /_next/
+Disallow: /dashboard/
+
+Sitemap: https://santemedical.edu.et/sitemap.xml
